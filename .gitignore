@@ -1,0 +1,13 @@
+# DB 本体は git 管理せず、GitHub Releases で配布する（100MB 制限への配慮）
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.gz
+*.zip
+
+# OS / editor
+.DS_Store
+__pycache__/
+*.pyc
